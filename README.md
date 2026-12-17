@@ -23,7 +23,7 @@ Add the dependency (Java 17+, Spring Boot 3):
 <dependency>
     <groupId>gr.athenarc.messaging</groupId>
     <artifactId>mailer-client</artifactId>
-    <version>0.1.0</version>
+    <version>0.2.0</version>
 </dependency>
 ```
 

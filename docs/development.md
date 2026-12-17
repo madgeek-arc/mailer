@@ -18,8 +18,6 @@
 ./mvnw install -DskipTests             # install core/client SNAPSHOTs for local consumers
 ```
 
-Verified: `./mvnw verify` passes (29 tests).
-
 ## Local SMTP
 
 Point an account at a local SMTP sink, for example GreenMail standalone or MailHog/Mailpit on
